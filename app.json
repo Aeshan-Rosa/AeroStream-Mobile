@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "AeroStream",
+    "slug": "aerostream-mobile",
+    "scheme": "aerostream",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.aerostream.mobile"
+    }
+  }
+}
+
